@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox id="fondo" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../../css/cssGestionPizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.partePropietario.ControllerGestionPedidos">
+   <children>
+      <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" stylesheets="@../../../../css/cssGestionPizza.css">
+         <children>
+            <Button fx:id="bIcono" mnemonicParsing="false" styleClass="botonIcono" stylesheets="@../../../../css/cssGestionPizza.css" />
+            <Label stylesheets="@../../../../css/cssGestionPizza.css" text="Pedidos">
+               <font>
+                  <Font name="Gabriola" size="45.0" />
+               </font>
+            </Label>
+         </children>
+         <VBox.margin>
+            <Insets left="160.0" top="30.0" />
+         </VBox.margin>
+      </HBox>
+      <TableView id="tabla" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="200.0" prefWidth="400.0" stylesheets="@../../../../css/cssGestionPizza.css">
+        <columns>
+          <TableColumn minWidth="-Infinity" text="Cliente" />
+          <TableColumn minWidth="-Infinity" text="Fecha" />
+            <TableColumn minWidth="-Infinity" text="Pizzas" />
+            <TableColumn minWidth="-Infinity" text="Estado" />
+            <TableColumn minWidth="-Infinity" text="Acciones" />
+        </columns>
+         <VBox.margin>
+            <Insets left="160.0" right="30.0" top="10.0" />
+         </VBox.margin>
+      </TableView>
+   </children>
+</VBox>

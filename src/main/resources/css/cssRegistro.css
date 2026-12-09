@@ -1,0 +1,43 @@
+#fondo{
+    -fx-background-image: url("../imagenes/fondoVariasPizzas.png");
+    -fx-background-size: cover;          /* Ajusta la imagen para cubrir todo el contenedor */
+    -fx-background-repeat: no-repeat;    /* Evita que se repita en mosaico */
+    -fx-background-position: center;     /* Centra la imagen */
+}
+
+#fondoVBox{
+    -fx-background-color: #ffe8cc;
+    -fx-border-color: #A00000;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 15px;
+    -fx-background-radius: 15px;
+    -fx-padding: 20px;
+}
+
+#botonPrincipal {
+    -fx-background-color: #a00000;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+#botonSecundario{
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #a00000;
+    -fx-border-radius: 9;
+    -fx-background-radius: 9;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.botonIcono {
+    -fx-background-color: rgba(255, 232, 204, 0.92);
+    -fx-border-color: #a00000;
+    -fx-border-width: 1.5px;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-padding: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.18), 6, 0, 0, 2);
+}

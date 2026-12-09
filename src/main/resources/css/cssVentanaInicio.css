@@ -1,0 +1,28 @@
+#fondo{
+    -fx-background-image: url("../imagenes/pizza.png");
+    -fx-background-size: cover;          /* Ajusta la imagen para cubrir todo el contenedor */
+    -fx-background-repeat: no-repeat;    /* Evita que se repita en mosaico */
+    -fx-background-position: center;     /* Centra la imagen */
+}
+
+#parteDatos{
+    -fx-background-color: #f1de82;
+}
+
+#botonPrincipal {
+    -fx-background-color: #a00000;
+    -fx-text-fill: #a00000;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-cursor: hand;
+}
+
+#botonSecundario{
+    -fx-background-color: transparent;
+    -fx-text-fill: #a00000;
+    -fx-border-color: #a00000;
+    -fx-border-radius: 9;
+    -fx-background-radius: 9;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}

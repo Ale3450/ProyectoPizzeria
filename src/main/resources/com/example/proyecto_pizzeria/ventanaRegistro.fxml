@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<HBox id="fondo" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../css/cssRegistro.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.ControllerRegistro">
+   <children>
+      <VBox id="fondoVBox" maxHeight="-Infinity" minHeight="-Infinity" prefHeight="380.0" prefWidth="400.0" stylesheets="@../../../css/cssRegistro.css">
+         <HBox.margin>
+            <Insets bottom="10.0" left="100.0" top="10.0" />
+         </HBox.margin>
+         <children>
+            <Label minHeight="-Infinity" minWidth="-Infinity" stylesheets="@../../../css/cssRegistro.css" text="Registro" textFill="#861919">
+               <font>
+                  <Font name="System Bold" size="29.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="120.0" />
+               </VBox.margin>
+            </Label>
+            <Label stylesheets="@../../../css/cssRegistro.css" text="Crea tu cuenta de cliente" textAlignment="CENTER" textFill="#861919">
+               <VBox.margin>
+                  <Insets left="90.0" />
+               </VBox.margin>
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="icono1" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../css/cssRegistro.css" />
+                  <TextField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Nombre y apellidos" stylesheets="@../../../css/cssRegistro.css" />
+               </children></HBox>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="icono2" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../css/cssRegistro.css" />
+                  <TextField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Usuario" stylesheets="@../../../css/cssRegistro.css" />
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="icono3" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../css/cssRegistro.css" />
+                  <TextField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Correo electrónico" stylesheets="@../../../css/cssRegistro.css" />
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="icono4" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../css/cssRegistro.css" />
+                  <PasswordField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Contraseña" stylesheets="@../../../css/cssRegistro.css" />
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="icono5" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../css/cssRegistro.css" />
+                  <PasswordField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Confirmar contraseña" stylesheets="@../../../css/cssRegistro.css" />
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" minHeight="25.0" prefHeight="100.0" prefWidth="200.0" stylesheets="@../../../css/cssRegistro.css">
+               <children>
+                  <Button id="botonPrincipal" fx:id="botonRe" minHeight="30.0" minWidth="-Infinity" mnemonicParsing="false" prefHeight="25.0" prefWidth="150.0" stylesheets="@../../../css/cssRegistro.css" text="Registrarse">
+                     <HBox.margin>
+                        <Insets left="5.0" right="5.0" />
+                     </HBox.margin>
+                  </Button>
+                  <Button id="botonSecundario" minHeight="30.0" minWidth="-Infinity" mnemonicParsing="false" prefHeight="25.0" prefWidth="150.0" stylesheets="@../../../css/cssRegistro.css" text="Volver al login">
+                     <HBox.margin>
+                        <Insets left="5.0" right="5.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin></HBox>
+         </children>
+      </VBox>
+   </children>
+</HBox>

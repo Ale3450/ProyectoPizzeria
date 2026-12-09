@@ -1,0 +1,18 @@
+.vBox {
+    -fx-background-color: #a00000;
+}
+
+    .botonDrawer{
+        -fx-background-color: transparent;
+    }
+
+
+
+    .botones {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+
+}
