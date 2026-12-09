@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<HBox id="fondo" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../../css/cssRegistro.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.parteCliente.ControllerPerfilCliente">
+   <children>
+      <VBox id="fondoVBox" maxHeight="-Infinity" minHeight="-Infinity" prefHeight="380.0" prefWidth="400.0" stylesheets="@../../../../css/cssRegistro.css">
+         <HBox.margin>
+            <Insets bottom="10.0" left="160.0" top="10.0" />
+         </HBox.margin>
+         <children>
+            <Label minHeight="-Infinity" minWidth="-Infinity" stylesheets="@../../../../css/cssRegistro.css" text="Perfil personal" textFill="#861919">
+               <font>
+                  <Font name="System Bold" size="29.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="90.0" />
+               </VBox.margin>
+            </Label>
+            <Label stylesheets="@../../../../css/cssRegistro.css" text="Aqui puedes modificar tus datos !!" textAlignment="CENTER" textFill="#861919">
+               <VBox.margin>
+                  <Insets left="60.0" />
+               </VBox.margin>
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+            <Label text="Nombre y apellidos" textFill="#861919">
+               <VBox.margin>
+                  <Insets left="130.0" top="10.0" />
+               </VBox.margin>
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Label>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="iconoN" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssRegistro.css" />
+                  <TextField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Nombre y apellidos" stylesheets="@../../../../css/cssRegistro.css" />
+               </children></HBox>
+            <Label text="Usuario" textFill="#861919">
+               <VBox.margin>
+                  <Insets left="130.0" top="10.0" />
+               </VBox.margin>
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Label>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="iconoU" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssRegistro.css" />
+                  <TextField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Usuario" stylesheets="@../../../../css/cssRegistro.css" />
+               </children>
+            </HBox>
+            <Label text="Correo electrónico" textFill="#861919">
+               <VBox.margin>
+                  <Insets left="130.0" top="10.0" />
+               </VBox.margin>
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Label>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="iconoCC" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssRegistro.css" />
+                  <TextField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Correo electrónico" stylesheets="@../../../../css/cssRegistro.css" />
+               </children>
+            </HBox>
+            <Label text="Contraseña" textFill="#861919">
+               <VBox.margin>
+                  <Insets left="130.0" top="10.0" />
+               </VBox.margin>
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Label>
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <Button fx:id="iconoC" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssRegistro.css" />
+                  <PasswordField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Contraseña" stylesheets="@../../../../css/cssRegistro.css" />
+               </children>
+            </HBox>
+            <HBox alignment="CENTER" minHeight="25.0" prefHeight="100.0" prefWidth="200.0" stylesheets="@../../../../css/cssRegistro.css">
+               <children>
+                  <Button id="botonPrincipal" fx:id="botonRe" minHeight="30.0" minWidth="-Infinity" mnemonicParsing="false" prefHeight="25.0" prefWidth="150.0" stylesheets="@../../../../css/cssRegistro.css" text="Guardar cambios">
+                     <HBox.margin>
+                        <Insets left="5.0" right="5.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin></HBox>
+         </children>
+      </VBox>
+   </children>
+
+</HBox>

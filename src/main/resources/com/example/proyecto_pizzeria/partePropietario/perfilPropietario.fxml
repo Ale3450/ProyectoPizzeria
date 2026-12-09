@@ -38,7 +38,7 @@
             </Label>
             <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
                <children>
-                  <Button fx:id="icono1" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssRegistro.css" />
+                  <Button fx:id="iconoN" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssRegistro.css" />
                   <TextField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Nombre y apellidos" stylesheets="@../../../../css/cssRegistro.css" />
                </children></HBox>
             <Label text="Usuario" textFill="#861919">
@@ -51,7 +51,7 @@
             </Label>
             <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
                <children>
-                  <Button fx:id="icono2" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssRegistro.css" />
+                  <Button fx:id="iconoU" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssRegistro.css" />
                   <TextField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Usuario" stylesheets="@../../../../css/cssRegistro.css" />
                </children>
             </HBox>
@@ -65,7 +65,7 @@
             </Label>
             <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
                <children>
-                  <Button fx:id="icono3" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssRegistro.css" />
+                  <Button fx:id="iconoCC" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssRegistro.css" />
                   <TextField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Correo electrónico" stylesheets="@../../../../css/cssRegistro.css" />
                </children>
             </HBox>
@@ -79,7 +79,7 @@
             </Label>
             <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
                <children>
-                  <Button fx:id="icono4" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssRegistro.css" />
+                  <Button fx:id="iconoC" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="30.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssRegistro.css" />
                   <PasswordField maxHeight="-Infinity" maxWidth="-Infinity" minHeight="30.0" minWidth="-Infinity" prefHeight="25.0" prefWidth="150.0" promptText="Contraseña" stylesheets="@../../../../css/cssRegistro.css" />
                </children>
             </HBox>

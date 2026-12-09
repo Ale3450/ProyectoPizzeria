@@ -2,31 +2,63 @@
 
 <?import javafx.geometry.*?>
 <?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
-<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.parteCliente.ControllerCarta">
+<VBox id="fondo" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../../css/cssCartaCliente.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.parteCliente.ControllerCarta">
    <children>
-      <Button mnemonicParsing="false" text="Nuestra carta">
+      <Button fx:id="botonCarta" mnemonicParsing="false" styleClass="botonIcono" stylesheets="@../../../../css/cssCartaCliente.css" text="Nuestra carta">
          <VBox.margin>
-            <Insets left="180.0" top="20.0" />
+            <Insets left="180.0" top="5.0" />
          </VBox.margin>
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
       </Button>
       <HBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="177.0" prefWidth="450.0">
          <VBox.margin>
             <Insets left="150.0" />
          </VBox.margin>
          <children>
-            <VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="170.0" prefWidth="140.0">
+            <VBox alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="170.0" prefWidth="140.0" styleClass="fondoBox" stylesheets="@../../../../css/cssCartaCliente.css">
                <HBox.margin>
                   <Insets left="20.0" right="20.0" />
                </HBox.margin>
                <children>
-                  <VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="114.0" prefWidth="140.0" />
+                  <ImageView fitHeight="100.0" fitWidth="120.0" pickOnBounds="true" preserveRatio="true" styleClass="imagenes">
+                     <image>
+                        <Image url="@../../../../imagenes/pizza-margarita.jpg" />
+                     </image>
+                     <VBox.margin>
+                        <Insets top="5.0" />
+                     </VBox.margin>
+                  </ImageView>
+                  <Label text="Margarita">
+                     <VBox.margin>
+                        <Insets top="10.0" />
+                     </VBox.margin></Label>
+                  <Label text="10,00 €" textFill="#cc1717" />
+                  <Button id="botonPrincipal" minHeight="-Infinity" mnemonicParsing="false" prefHeight="25.0" stylesheets="@../../../../css/cssCartaCliente.css" text="Comprar" />
                </children>
             </VBox>
-            <VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="170.0" prefWidth="170.0">
+            <VBox alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="170.0" prefWidth="140.0" styleClass="fondoBox" stylesheets="@../../../../css/cssCartaCliente.css">
                <children>
-                  <VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="85.0" prefWidth="170.0" />
+                  <ImageView fitHeight="100.0" fitWidth="120.0" pickOnBounds="true" preserveRatio="true" styleClass="imagenes">
+                     <image>
+                        <Image url="@../../../../imagenes/pizza-hawaiana.png" />
+                     </image>
+                     <VBox.margin>
+                        <Insets top="5.0" />
+                     </VBox.margin>
+                  </ImageView>
+                  <Label text="Hawaiana">
+                     <VBox.margin>
+                        <Insets top="10.0" />
+                     </VBox.margin>
+                  </Label>
+                  <Label text="20,00 €" textFill="#cc1717" />
+                  <Button id="botonPrincipal" minHeight="-Infinity" mnemonicParsing="false" prefHeight="25.0" stylesheets="@../../../../css/cssCartaCliente.css" text="Comprar" />
                </children>
                <HBox.margin>
                   <Insets left="20.0" right="20.0" />
@@ -34,10 +66,59 @@
             </VBox>
          </children>
       </HBox>
-      <HBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="177.0" prefWidth="450.0">
+      <HBox alignment="TOP_CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="177.0" prefWidth="450.0">
          <VBox.margin>
             <Insets left="150.0" />
          </VBox.margin>
+         <children>
+            <VBox alignment="TOP_CENTER" maxHeight="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="170.0" prefWidth="140.0" styleClass="fondoBox" stylesheets="@../../../../css/cssCartaCliente.css">
+               <HBox.margin>
+                  <Insets left="20.0" right="20.0" />
+               </HBox.margin>
+               <children>
+                  <ImageView fitHeight="100.0" fitWidth="120.0" pickOnBounds="true" preserveRatio="true" styleClass="imagenes">
+                     <image>
+                        <Image url="@../../../../imagenes/pizza-pepperoni-receta.jpg" />
+                     </image>
+                     <VBox.margin>
+                        <Insets top="5.0" />
+                     </VBox.margin>
+                  </ImageView>
+                  <Label text="Peperoni">
+                     <VBox.margin>
+                        <Insets top="10.0" />
+                     </VBox.margin>
+                  </Label>
+                  <Label text="13,50 €" textFill="#cc1717" />
+                  <Button id="botonPrincipal" minHeight="-Infinity" mnemonicParsing="false" prefHeight="25.0" stylesheets="@../../../../css/cssCartaCliente.css" text="Comprar" />
+               </children>
+            </VBox>
+            <VBox alignment="TOP_CENTER" maxHeight="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="170.0" prefWidth="140.0" styleClass="fondoBox" stylesheets="@../../../../css/cssCartaCliente.css">
+               <HBox.margin>
+                  <Insets left="20.0" right="20.0" />
+               </HBox.margin>
+               <children>
+                  <ImageView fitWidth="120.0" pickOnBounds="true" preserveRatio="true" styleClass="imagenes">
+                     <image>
+                        <Image url="@../../../../imagenes/pizza-barbacoa.jpg" />
+                     </image>
+                     <VBox.margin>
+                        <Insets top="5.0" />
+                     </VBox.margin>
+                  </ImageView>
+                  <Label text="Barbacoa">
+                     <VBox.margin>
+                        <Insets top="10.0" />
+                     </VBox.margin>
+                  </Label>
+                  <Label text="15,00 €" textFill="#cc1717" />
+                  <Button id="botonPrincipal" minHeight="-Infinity" mnemonicParsing="false" prefHeight="25.0" stylesheets="@../../../../css/cssCartaCliente.css" text="Comprar">
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin></Button>
+               </children>
+            </VBox>
+         </children>
       </HBox>
    </children>
 </VBox>

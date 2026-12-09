@@ -1,10 +1,15 @@
 package com.example.proyecto_pizzeria.partePropietario;
 
 import javafx.fxml.FXML;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
 import javafx.scene.control.Button;
+import javafx.scene.layout.VBox;
 import javafx.scene.paint.Color;
 import org.kordamp.ikonli.fontawesome5.FontAwesomeSolid;
 import org.kordamp.ikonli.javafx.FontIcon;
+
+import java.io.IOException;
 
 public class ControllerInicioProp {
 
@@ -15,6 +20,9 @@ public class ControllerInicioProp {
 
     @FXML
     Button iconoP, iconoC,iconoPe,iconoD;
+
+    @FXML
+    VBox vBox;
 
     @FXML
     public void initialize(){
@@ -42,5 +50,36 @@ public class ControllerInicioProp {
         iconoD.setGraphic(icono4);
     }
 
+    private void cargarVista(String ruta) {
 
+        try {
+            FXMLLoader loader = new FXMLLoader(getClass().getResource(ruta));
+            Parent vista = loader.load();
+
+            vBox.getChildren().clear();
+
+            vBox.getChildren().add(vista);
+        } catch (IOException e) {
+
+        }
+    }
+
+    @FXML
+    private void mostrarPizzas() {
+
+        cargarVista("gestionPizza.fxml");
+    }
+
+    @FXML
+    private void mostrarClientes() {
+
+        cargarVista("gestionCliente.fxml");
+
+    }
+
+    @FXML
+    private void mostrarPedidos() {
+
+        cargarVista("gestionPedidos.fxml");
+    }
 }

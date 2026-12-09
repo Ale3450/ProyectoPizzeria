@@ -5,7 +5,7 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
-<VBox id="fondo" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../../css/cssInicioProp.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.partePropietario.ControllerInicioProp">
+<VBox id="fondo" fx:id="vBox" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../../css/cssInicioProp.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.partePropietario.ControllerInicioProp">
    <padding>
       <Insets left="150.0" />
    </padding>
@@ -33,7 +33,7 @@
                   <Insets left="20.0" right="20.0" />
                </HBox.margin>
                <children>
-                  <Button fx:id="iconoP" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="50.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssInicioProp.css">
+                  <Button fx:id="iconoP" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarPizzas" prefHeight="50.0" prefWidth="50.0" styleClass="botonIcono2" stylesheets="@../../../../css/cssInicioProp.css">
                      <font>
                         <Font size="17.0" />
                      </font></Button>
@@ -45,7 +45,7 @@
                   <Insets left="20.0" right="20.0" />
                </HBox.margin>
                <children>
-                  <Button fx:id="iconoC" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="50.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssInicioProp.css">
+                  <Button fx:id="iconoC" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarClientes" prefHeight="50.0" prefWidth="50.0" styleClass="botonIcono2" stylesheets="@../../../../css/cssInicioProp.css">
                      <font>
                         <Font size="17.0" />
                      </font></Button>
@@ -64,7 +64,7 @@
                   <Insets left="20.0" right="20.0" />
                </HBox.margin>
                <children>
-                  <Button fx:id="iconoPe" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" prefHeight="50.0" prefWidth="50.0" styleClass="botonIcono" stylesheets="@../../../../css/cssInicioProp.css">
+                  <Button fx:id="iconoPe" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#mostrarPedidos" prefHeight="50.0" prefWidth="50.0" styleClass="botonIcono2" stylesheets="@../../../../css/cssInicioProp.css">
                      <font>
                         <Font size="17.0" />
                      </font></Button>
