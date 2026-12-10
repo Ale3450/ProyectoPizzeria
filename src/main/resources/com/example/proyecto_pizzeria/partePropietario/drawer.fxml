@@ -9,7 +9,7 @@
    <children>
       <BorderPane prefHeight="200.0" prefWidth="200.0" stylesheets="@../../../../css/cssDrawer.css">
          <center>
-            <StackPane fx:id="panelCambiante" prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+            <StackPane fx:id="panelCambiante" alignment="TOP_LEFT" prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER">
                <BorderPane.margin>
                   <Insets />
                </BorderPane.margin></StackPane>

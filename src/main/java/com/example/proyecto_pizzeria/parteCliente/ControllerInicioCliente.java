@@ -1,10 +1,15 @@
 package com.example.proyecto_pizzeria.parteCliente;
 
 import javafx.fxml.FXML;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
 import javafx.scene.control.Button;
+import javafx.scene.layout.StackPane;
 import javafx.scene.paint.Color;
 import org.kordamp.ikonli.fontawesome5.FontAwesomeSolid;
 import org.kordamp.ikonli.javafx.FontIcon;
+
+import java.io.IOException;
 
 public class ControllerInicioCliente {
 
@@ -15,6 +20,9 @@ public class ControllerInicioCliente {
 
     @FXML
     Button iconoP, iconoC,iconoPe;
+
+    @FXML
+    StackPane vistaSP;
 
     @FXML
     public void initialize(){
@@ -35,4 +43,38 @@ public class ControllerInicioCliente {
         iconoC.setGraphic(icono2);
         iconoPe.setGraphic(icono3);
     }
+
+    private void cargarVista(String ruta) {
+
+        try {
+            FXMLLoader loader = new FXMLLoader(getClass().getResource(ruta));
+            Parent vista = loader.load();
+
+            vistaSP.getChildren().clear();
+
+            vistaSP.getChildren().add(vista);
+        } catch (IOException e) {
+
+        }
+    }
+
+    @FXML
+    private void mostrarPizzas() {
+
+        cargarVista("cartaCliente.fxml");
+    }
+
+    @FXML
+    private void mostrarPerfil() {
+
+        cargarVista("perfilCliente.fxml");
+
+    }
+
+    @FXML
+    private void mostrarPedidos() {
+
+        cargarVista("misPedidos.fxml");
+    }
 }
+

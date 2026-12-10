@@ -5,6 +5,7 @@
 <?import javafx.scene.layout.*?>
 <?import javafx.scene.text.*?>
 
+
 <VBox id="fondo" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" stylesheets="@../../../../css/cssGestionPizza.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.proyecto_pizzeria.partePropietario.ControllerGestionPizza">
    <children>
       <HBox alignment="CENTER_LEFT" prefHeight="100.0" prefWidth="200.0" stylesheets="@../../../../css/cssGestionPizza.css">
@@ -30,7 +31,7 @@
       </HBox>
       <TableView id="tabla" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="200.0" prefWidth="400.0" stylesheets="@../../../../css/cssGestionPizza.css">
         <columns>
-          <TableColumn minWidth="-Infinity" prefWidth="100.0" text="Stock" />
+          <TableColumn minWidth="-Infinity" prefWidth="100.0" text="Nombre" />
           <TableColumn minWidth="-Infinity" prefWidth="100.0" text="Precio" />
             <TableColumn minWidth="-Infinity" prefWidth="100.0" text="Stock" />
             <TableColumn minWidth="-Infinity" prefWidth="100.0" text="Acciones" />

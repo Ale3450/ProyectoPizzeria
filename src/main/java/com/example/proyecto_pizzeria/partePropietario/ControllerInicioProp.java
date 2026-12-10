@@ -4,6 +4,7 @@ import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.control.Button;
+import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
 import javafx.scene.paint.Color;
 import org.kordamp.ikonli.fontawesome5.FontAwesomeSolid;
@@ -23,6 +24,10 @@ public class ControllerInicioProp {
 
     @FXML
     VBox vBox;
+
+
+    @FXML
+    StackPane vistaSP;
 
     @FXML
     public void initialize(){
@@ -56,9 +61,9 @@ public class ControllerInicioProp {
             FXMLLoader loader = new FXMLLoader(getClass().getResource(ruta));
             Parent vista = loader.load();
 
-            vBox.getChildren().clear();
+            vistaSP.getChildren().clear();
 
-            vBox.getChildren().add(vista);
+            vistaSP.getChildren().add(vista);
         } catch (IOException e) {
 
         }

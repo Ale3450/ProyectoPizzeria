@@ -22,7 +22,7 @@
       </HBox>
       <TableView id="tabla" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="200.0" prefWidth="400.0" stylesheets="@../../../../css/cssGestionPizza.css">
         <columns>
-          <TableColumn minWidth="-Infinity" text="Fecha" />
+          <TableColumn minWidth="-Infinity" text="Cliente" />
           <TableColumn minWidth="-Infinity" text="Fecha" />
             <TableColumn minWidth="-Infinity" text="Pizzas" />
             <TableColumn minWidth="-Infinity" text="Estado" />
